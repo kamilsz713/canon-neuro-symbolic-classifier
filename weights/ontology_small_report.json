@@ -1,0 +1,99 @@
+{
+  "created_at": "2026-07-22T22:44:49.246176+00:00",
+  "model_name": "ontology_small",
+  "data_path": "data/dane_med6P_SEL.csv",
+  "target_col": "Zgon",
+  "selected_features": [
+    "Czas_Sterydow",
+    "Manifestacja_Pokarmowy",
+    "Plazmaferezy",
+    "Powiklania_Serce/pluca",
+    "Zaostrz_Wymagajace_OIT"
+  ],
+  "ontology_small_path": "mapping/ontology_small.json",
+  "ontology_small": {
+    "name": "smiertelnosc_top5_high_auc",
+    "children": [
+      {
+        "name": "terapia_intensywna",
+        "children": [
+          {
+            "name": "czas_sterydow",
+            "mapping": [
+              "Czas_Sterydow"
+            ]
+          },
+          {
+            "name": "plazmaferezy",
+            "mapping": [
+              "Plazmaferezy"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ciezkosc_powiklan",
+        "children": [
+          {
+            "name": "powiklania_serce_pluca",
+            "mapping": [
+              "Powiklania_Serce/pluca"
+            ]
+          },
+          {
+            "name": "zaostrzenia_oit",
+            "mapping": [
+              "Zaostrz_Wymagajace_OIT"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "manifestacja_kliniczna",
+        "children": [
+          {
+            "name": "manifestacja_pokarmowy",
+            "mapping": [
+              "Manifestacja_Pokarmowy"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "feature_profile": "high_auc",
+  "metrics": {
+    "auc": 0.9397163120567376,
+    "accuracy": 0.9235294117647059,
+    "precision": 0.8636363636363636,
+    "recall": 0.6551724137931034,
+    "f1": 0.7450980392156863
+  },
+  "config": {
+    "hidden_dim": 128,
+    "dropout": 0.18725848290806757,
+    "lr": 0.0018351563753120094,
+    "weight_decay": 0.0022078451087041056,
+    "mixup_alpha": 0.31480766413693256,
+    "rank_weight": 1.4863031743739121,
+    "rank_margin": 0.2527905254415851,
+    "token_dim": 6,
+    "focal_gamma": 1.4846572364683281,
+    "focal_alpha": 0.7323726649247175,
+    "sparsity_weight": 0.03598081592001472,
+    "branch_head_weight": 0.1916754039252669,
+    "mlp_layers": 2,
+    "deterministic": true,
+    "epochs": 80,
+    "batch_size": 64,
+    "label_smoothing": 0.15,
+    "seed": 42,
+    "ontology_profile": "high_auc",
+    "pos_weight": 4.818181818181818
+  },
+  "best_epoch": 10,
+  "best_val_loss": 0.21436311304569244,
+  "best_val_auc": 0.9424603174603176,
+  "monitor": "val_loss",
+  "best_monitor_score": 0.21436311304569244
+}

@@ -1,0 +1,6 @@
+# Tested with Python 3.12. Exact versions used for the published reference run.
+numpy==2.4.6
+pandas==2.3.3
+scikit-learn==1.7.2
+torch==2.9.1
+joblib==1.5.2

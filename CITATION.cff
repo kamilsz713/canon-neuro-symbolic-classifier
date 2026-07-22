@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release."
+title: "Utilizing Concept Ontologies for Designing Neural Network-Based Classifiers"
+type: software
+version: 1.0.0
+license: MIT
+
+authors:
+  - given-names: Kamil
+    family-names: Szwed
+    email: kamil.szwed01@outlook.com
+    affiliation: "Institute of Computer Science, University of Rzeszów, Rzeszów, Poland"
+    orcid: "https://orcid.org/0009-0008-4077-5501"
+
+abstract: >
+  Deep neural networks have achieved substantial success in image, text, and signal analysis, but their advantage is less consistent for heterogeneous tabular data, where tree-based ensemble methods often remain strong baselines. This study proposes CANON (Cross-Attention Neuro-symbolic Ontology Network), a neuro-symbolic architecture that integrates a hierarchical a priori concept ontology with a modular mixture-of-experts mechanism. CANON is designed to combine data-driven representation learning with explicit domain structure and to reduce the influence of irrelevant or weakly informative features. The architecture was evaluated on a comprehensive dataset of medical records and compared with selected tree-based machine learning methods and deep neural network models. The experimental results show that CANON achieved the best predictive performance among the evaluated methods while maintaining an explicit correspondence between groups of clinical concepts and individual model components. These findings indicate that ontology-guided neural architectures can provide an effective basis for accurate and interpretable clinical decision support and may also be useful in other regulated domains in which predictive models must remain consistent with domain-specific knowledge.
+
+keywords:
+  - concept ontologies
+  - neural networks
+  - classification
+  - machine learning

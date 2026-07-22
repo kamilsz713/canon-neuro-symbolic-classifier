@@ -1,0 +1,40 @@
+{
+  "name": "smiertelnosc_top5_high_auc",
+  "children": [
+    {
+      "name": "terapia_intensywna",
+      "children": [
+        {
+          "name": "czas_sterydow",
+          "mapping": ["Czas_Sterydow"]
+        },
+        {
+          "name": "plazmaferezy",
+          "mapping": ["Plazmaferezy"]
+        }
+      ]
+    },
+    {
+      "name": "ciezkosc_powiklan",
+      "children": [
+        {
+          "name": "powiklania_serce_pluca",
+          "mapping": ["Powiklania_Serce/pluca"]
+        },
+        {
+          "name": "zaostrzenia_oit",
+          "mapping": ["Zaostrz_Wymagajace_OIT"]
+        }
+      ]
+    },
+    {
+      "name": "manifestacja_kliniczna",
+      "children": [
+        {
+          "name": "manifestacja_pokarmowy",
+          "mapping": ["Manifestacja_Pokarmowy"]
+        }
+      ]
+    }
+  ]
+}

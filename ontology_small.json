@@ -1,0 +1,19 @@
+{
+  "seed": [42],
+  "epochs": 500,
+  "batch_size": 64,
+  "hidden_dim": 128,
+  "dropout": 0.18725848290806757,
+  "lr": 0.0018351563753120094,
+  "weight_decay": 0.0022078451087041056,
+  "mixup_alpha": 0.31480766413693256,
+  "rank_weight": 1.4863031743739121,
+  "rank_margin": 0.2527905254415851,
+  "token_dim": 6,
+  "focal_gamma": 1.4846572364683281,
+  "focal_alpha": 0.7323726649247175,
+  "label_smoothing": 0.15,
+  "sparsity_weight": 0.03598081592001472,
+  "deterministic": true,
+  "branch_head_weight": 0.1916754039252669
+}

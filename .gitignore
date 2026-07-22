@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Note: weights/ (trained parameters + report) is intentionally committed
+# so the published results can be reproduced / inspected without retraining.
